@@ -1,0 +1,77 @@
+[
+  {
+    "id": "single-supplement",
+    "title": "Single Supplement & Solo Value Calculator",
+    "short_title": "Single Supplement Calculator",
+    "category": "Cost & Pricing",
+    "badge": "Most Popular",
+    "path": "/calculators/single-supplement/",
+    "summary": "Calculate the true single supplement percentage, daily solo cost, and whether a tour or cruise meets Solo Traveler's \u226415% low-supplement benchmark.",
+    "features": [
+      "Instant supplement % & Solo Traveler tier rating",
+      "Per-day solo cost vs. twin-share comparison",
+      "Shareable URL parameters for comparing quotes"
+    ],
+    "schema_category": "FinanceApplication"
+  },
+  {
+    "id": "trip-budget",
+    "title": "Solo Trip Daily & Total Budget Estimator",
+    "short_title": "Solo Budget Estimator",
+    "category": "Cost & Pricing",
+    "badge": "Interactive",
+    "path": "/calculators/trip-budget/",
+    "summary": "Estimate realistic solo travel costs across accommodation, food, transit, activities, and buffer reserves\u2014factoring in solo-specific single-room realities.",
+    "features": [
+      "Regional cost-tier presets (Budget, Mid-Range, Comfort)",
+      "Automatic 100% single-occupancy lodging weighting",
+      "Category breakdown & emergency reserve calculation"
+    ],
+    "schema_category": "FinanceApplication"
+  },
+  {
+    "id": "packing-checklist",
+    "title": "Interactive Solo Packing Checklist Builder",
+    "short_title": "Solo Packing Checklist",
+    "category": "Preparation",
+    "badge": "Offline Ready",
+    "path": "/tools/packing-checklist/",
+    "summary": "Generate a customized, printable, and browser-saved carry-on or checked-bag packing list tailored to trip duration, climate, and travel style.",
+    "features": [
+      "Climate & trip-style smart item presets",
+      "Solo-specific security & backup document essentials",
+      "Auto-saves progress in localStorage + print view"
+    ],
+    "schema_category": "TravelApplication"
+  },
+  {
+    "id": "safety-readiness",
+    "title": "Solo Safety & Emergency Readiness Card",
+    "short_title": "Safety & ICE Card",
+    "category": "Safety & Logistics",
+    "badge": "Printable",
+    "path": "/tools/safety-readiness/",
+    "summary": "Build a printable wallet ICE (In Case of Emergency) card and run through a pre-departure digital, financial, and arrival safety audit.",
+    "features": [
+      "Printable wallet-sized emergency contact & medical card",
+      "Arrival-night & backup payment redundancy checklist",
+      "100% client-side\u2014zero personal data leaves your browser"
+    ],
+    "schema_category": "TravelApplication"
+  },
+  {
+    "id": "currency-tip-card",
+    "title": "Quick Currency & Tipping Reference Card",
+    "short_title": "Currency & Tipping Card",
+    "category": "On-Trip Utility",
+    "badge": "Pocket Cheat Sheet",
+    "path": "/tools/currency-tip-card/",
+    "summary": "Generate a quick-reference exchange rate conversion table (1 to 200 units) and local tipping etiquette guide to screenshot before crossing borders.",
+    "features": [
+      "Custom exchange rate cheat-sheet table",
+      "Country tipping & cash-vs-card etiquette presets",
+      "Mobile-optimized screenshot card layout"
+    ],
+    "schema_category": "TravelApplication"
+  }
+]

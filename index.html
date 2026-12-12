@@ -1,0 +1,98 @@
+---
+layout: default
+title: "Solo Traveler Tools — Free Calculators, Checklists & Planners"
+description: "Free interactive single supplement calculators, solo trip budget estimators, packing checklists, and safety cards."
+---
+
+<section class="st-hero">
+  <div class="st-hero-art" aria-hidden="true">
+    <svg viewBox="0 0 1440 360" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#1A8FE3"/>
+          <stop offset="48%" stop-color="#276F9B"/>
+          <stop offset="82%" stop-color="#C86D3B"/>
+          <stop offset="100%" stop-color="#E68A3E"/>
+        </linearGradient>
+        <linearGradient id="dune1" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#0E2A47"/>
+          <stop offset="55%" stop-color="#263B52"/>
+          <stop offset="100%" stop-color="#6B4226"/>
+        </linearGradient>
+        <linearGradient id="dune2" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#0A1E36"/>
+          <stop offset="60%" stop-color="#1A2C42"/>
+          <stop offset="100%" stop-color="#4A2C18"/>
+        </linearGradient>
+      </defs>
+      <rect width="1440" height="360" fill="url(#skyGrad)"/>
+      <circle cx="1140" cy="115" r="95" fill="#F6AD55" opacity="0.22"/>
+      <path d="M0,210 Q320,165 680,215 T1440,185 L1440,360 L0,360 Z" fill="url(#dune1)" opacity="0.88"/>
+      <path d="M0,255 Q420,215 860,260 T1440,225 L1440,360 L0,360 Z" fill="url(#dune2)"/>
+      <path d="M0,295 Q540,265 1020,305 T1440,280 L1440,360 L0,360 Z" fill="#08172B"/>
+    </svg>
+  </div>
+
+  <div class="st-container st-hero-content">
+    <h1>Practical calculators &amp; planners built for traveling solo.</h1>
+    <p class="st-hero-sub">Audit single supplements, estimate true solo budgets, pack smart, and generate printable wallet safety cards—100% private in your browser.</p>
+
+    <div class="st-hero-actions">
+      <a href="{{ '/calculators/single-supplement/' | relative_url }}" class="st-pill-btn st-hero-cta">Open Single Supplement Calculator &rarr;</a>
+      <a href="#tools-directory" class="st-hero-secondary">Explore All {{ site.data.tools | size }} Tools</a>
+    </div>
+  </div>
+</section>
+
+<section class="st-directory" id="tools-directory">
+  <div class="st-container">
+    <div class="st-section-bar">
+      <span class="st-kicker">SOLO TRAVELER TOOLKIT</span>
+      <span class="st-kicker-stats">No sign-up required &middot; Works offline &middot; Zero tracking</span>
+    </div>
+
+    <div class="st-category-pills" role="tablist" aria-label="Filter tools by category">
+      <button type="button" class="st-cat-pill active" data-cat="all">All Tools ({{ site.data.tools | size }})</button>
+      <button type="button" class="st-cat-pill" data-cat="Cost & Pricing">Cost &amp; Pricing</button>
+      <button type="button" class="st-cat-pill" data-cat="Preparation">Preparation</button>
+      <button type="button" class="st-cat-pill" data-cat="Safety & Logistics">Safety &amp; Logistics</button>
+      <button type="button" class="st-cat-pill" data-cat="On-Trip Utility">On-Trip Utility</button>
+    </div>
+
+    <div class="st-tools-grid" id="toolsGrid">
+      {% for tool in site.data.tools %}
+        <article class="st-tool-card" data-category="{{ tool.category }}">
+          <div class="st-tool-card-top">
+            <span class="st-pill-badge badge-sky">{{ tool.category }}</span>
+            <span class="st-pill-badge badge-neutral">{{ tool.badge }}</span>
+          </div>
+
+          <h2 class="st-tool-title">
+            <a href="{{ tool.path | relative_url }}">{{ tool.title }}</a>
+          </h2>
+
+          <p class="st-tool-summary">{{ tool.summary }}</p>
+
+          <ul class="st-tool-features">
+            {% for feat in tool.features %}
+              <li>{{ feat }}</li>
+            {% endfor %}
+          </ul>
+
+          <div class="st-tool-bottom">
+            <a href="{{ tool.path | relative_url }}" class="st-card-cta st-full-btn">Launch Tool &rarr;</a>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+
+    <div class="st-ecosystem-banner">
+      <div>
+        <span class="st-kicker-light">CONNECTED DIRECTORY</span>
+        <h3>Looking for tours &amp; river cruises that already pass the &le;15% supplement test?</h3>
+        <p>Browse verified 0% and low-supplement itineraries audited by our editorial team.</p>
+      </div>
+      <a href="{{ site.ecosystem.trips }}" class="st-pill-btn st-pill-primary">Explore trips.solotraveler.org &rarr;</a>
+    </div>
+  </div>
+</section>

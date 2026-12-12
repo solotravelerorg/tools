@@ -1,0 +1,13 @@
+---
+layout: null
+permalink: /api/v1/tools.json
+---
+{
+  "meta": {
+    "source": "Solo Traveler Tools",
+    "url": "https://tools.solotraveler.org/api/v1/tools.json",
+    "count": {{ site.data.tools | size }},
+    "updated_at": "{{ site.time | date: '%Y-%m-%d' }}"
+  },
+  "tools": {{ site.data.tools | jsonify }}
+}

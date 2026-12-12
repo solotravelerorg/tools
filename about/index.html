@@ -1,0 +1,32 @@
+---
+layout: default
+title: "Privacy & Methodology — Solo Traveler Tools"
+description: "How Solo Traveler Tools calculates single supplement benchmarks and protects user privacy with 100% client-side execution."
+---
+
+<section class="st-subpage-hero">
+  <div class="st-container">
+    <span class="st-kicker-light">METHODOLOGY &amp; PRIVACY</span>
+    <h1>About Solo Traveler Tools</h1>
+    <p>Built to solve the specific financial, packing, and safety realities of traveling alone.</p>
+  </div>
+</section>
+
+<section class="st-directory">
+  <div class="st-container st-prose">
+    <h2>1. Single Supplement Benchmark Formula</h2>
+    <p>We calculate single supplement markup using the industry-standard percentage over the twin-share per-person base price:</p>
+    <p><code>Supplement % = (Single Supplement &divide; Twin-Share Base Price) &times; 100</code></p>
+    <ul>
+      <li><strong>0%:</strong> Zero Supplement (waived or solo-dedicated departure)</li>
+      <li><strong>0.1% – 15%:</strong> Low Supplement (meets Solo Traveler's editorial cap)</li>
+      <li><strong>&gt;15%:</strong> Standard / High Supplement</li>
+    </ul>
+
+    <h2>2. 100% Client-Side Privacy</h2>
+    <p>Every calculator, packing checklist, and wallet emergency card runs locally in your web browser using vanilla JavaScript and <code>localStorage</code>. None of your budget figures, emergency contacts, or medical notes are transmitted to any server.</p>
+
+    <h2>3. JSON Metadata Endpoint</h2>
+    <p>Developers can inspect the structured tools index at <a href="{{ '/api/v1/tools.json' | relative_url }}"><code>/api/v1/tools.json</code></a>.</p>
+  </div>
+</section>

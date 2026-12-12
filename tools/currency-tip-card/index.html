@@ -1,0 +1,75 @@
+---
+layout: default
+title: "Quick Currency & Tipping Reference Card — Solo Traveler Tools"
+description: "Generate a quick-reference currency conversion cheat sheet and local tipping etiquette card to screenshot before crossing borders."
+---
+
+<section class="st-subpage-hero">
+  <div class="st-container">
+    <nav class="st-breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Tools Directory</a> &rsaquo;
+      <span>On-Trip Utility</span>
+    </nav>
+    <h1>Quick Currency &amp; Tipping Reference Card</h1>
+    <p>Generate a clean conversion table and tipping etiquette card to screenshot onto your phone lock screen before landing.</p>
+  </div>
+</section>
+
+<section class="st-directory">
+  <div class="st-container st-tool-workspace">
+    <div class="st-panel">
+      <h2>Destination Settings</h2>
+      <div class="st-preset-row">
+        <span class="st-small">Quick presets:</span>
+        <button type="button" class="st-chip-btn" data-fx-preset="EUR,USD,1.08,Round up at cafés; 5–10% in sit-down restaurants">Eurozone (EUR)</button>
+        <button type="button" class="st-chip-btn" data-fx-preset="JPY,USD,0.0067,No tipping in Japan—service is included">Japan (JPY)</button>
+        <button type="button" class="st-chip-btn" data-fx-preset="MAD,USD,0.10,10% in restaurants; 10–20 MAD for porters/guides">Morocco (MAD)</button>
+        <button type="button" class="st-chip-btn" data-fx-preset="GBP,USD,1.27,10–12.5% if service charge not already added">UK (GBP)</button>
+      </div>
+
+      <div class="st-field-row">
+        <div class="st-field">
+          <label for="fxLocalCode">Local Currency Code</label>
+          <input type="text" id="fxLocalCode" value="EUR" maxlength="5">
+        </div>
+        <div class="st-field">
+          <label for="fxHomeCode">Home Currency Code</label>
+          <input type="text" id="fxHomeCode" value="USD" maxlength="5">
+        </div>
+      </div>
+
+      <div class="st-field">
+        <label for="fxRate">Exchange Rate (1 Local Unit = ? Home Currency)</label>
+        <input type="number" id="fxRate" step="0.0001" value="1.08">
+      </div>
+
+      <div class="st-field">
+        <label for="fxTipNote">Local Tipping &amp; Cash Note</label>
+        <input type="text" id="fxTipNote" value="Round up at cafés; 5–10% in sit-down restaurants">
+      </div>
+    </div>
+
+    <div class="st-panel">
+      <div class="st-cheat-card">
+        <div class="st-cheat-header">
+          <strong id="fxCardTitle">EUR &rarr; USD Pocket Cheat Sheet</strong>
+          <span id="fxCardRateLabel">1 EUR = 1.08 USD</span>
+        </div>
+        <table class="st-fx-table">
+          <thead>
+            <tr>
+              <th id="fxThLocal">Local (EUR)</th>
+              <th id="fxThHome">Home (USD)</th>
+              <th id="fxThLocal2">Local (EUR)</th>
+              <th id="fxThHome2">Home (USD)</th>
+            </tr>
+          </thead>
+          <tbody id="fxTableBody"></tbody>
+        </table>
+        <div class="st-cheat-tip">
+          <strong>Tipping Etiquette:</strong> <span id="fxCardTip">Round up at cafés; 5–10% in sit-down restaurants</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

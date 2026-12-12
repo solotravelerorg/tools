@@ -1,0 +1,86 @@
+---
+layout: default
+title: "Solo Safety & Emergency Readiness Card — Solo Traveler Tools"
+description: "Create a printable wallet ICE (In Case of Emergency) card and review essential solo travel safety checks."
+---
+
+<section class="st-subpage-hero">
+  <div class="st-container">
+    <nav class="st-breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Tools Directory</a> &rsaquo;
+      <span>Safety &amp; Logistics</span>
+    </nav>
+    <h1>Solo Safety &amp; Wallet ICE Card Generator</h1>
+    <p>Fill out your emergency details locally in your browser to render a clean, printable wallet card. Nothing is ever uploaded or stored on a server.</p>
+  </div>
+</section>
+
+<section class="st-directory">
+  <div class="st-container st-tool-workspace">
+    <div class="st-panel">
+      <h2>Emergency Card Details (Local Only)</h2>
+      <div class="st-field">
+        <label for="iceName">Full Legal Name</label>
+        <input type="text" id="iceName" placeholder="Alex Morgan">
+      </div>
+      <div class="st-field-row">
+        <div class="st-field">
+          <label for="iceNationality">Nationality / Passport</label>
+          <input type="text" id="iceNationality" placeholder="Canadian">
+        </div>
+        <div class="st-field">
+          <label for="iceBlood">Blood Type / Allergies</label>
+          <input type="text" id="iceBlood" placeholder="O+ / No known allergies">
+        </div>
+      </div>
+      <div class="st-field-row">
+        <div class="st-field">
+          <label for="iceContact1">Primary Emergency Contact</label>
+          <input type="text" id="iceContact1" placeholder="Jordan Morgan (Sibling)">
+        </div>
+        <div class="st-field">
+          <label for="icePhone1">Emergency Phone (with +Country Code)</label>
+          <input type="text" id="icePhone1" placeholder="+1 416-555-0192">
+        </div>
+      </div>
+      <div class="st-field-row">
+        <div class="st-field">
+          <label for="iceInsurer">Travel Insurance Provider</label>
+          <input type="text" id="iceInsurer" placeholder="Allianz Global Assistance">
+        </div>
+        <div class="st-field">
+          <label for="icePolicy">Policy # &amp; 24/7 Collect Phone</label>
+          <input type="text" id="icePolicy" placeholder="POL-884920 / +1 800-555-0144">
+        </div>
+      </div>
+
+      <button type="button" id="icePrintBtn" class="st-pill-btn st-pill-primary">Print Wallet ICE Card</button>
+    </div>
+
+    <div class="st-panel">
+      <h2>Live Wallet Card Preview</h2>
+      <div class="st-ice-card" id="iceCardPreview">
+        <div class="st-ice-header">
+          <strong>IN CASE OF EMERGENCY (ICE)</strong>
+          <span>SOLO TRAVELER CARD</span>
+        </div>
+        <div class="st-ice-body">
+          <p><strong>Traveler:</strong> <span id="prevIceName">Alex Morgan</span> (<span id="prevIceNat">Canadian</span>)</p>
+          <p><strong>Medical / Allergies:</strong> <span id="prevIceMed">O+ / No known allergies</span></p>
+          <p><strong>Emergency Contact:</strong> <span id="prevIceContact">Jordan Morgan (Sibling)</span></p>
+          <p><strong>Phone:</strong> <span id="prevIcePhone">+1 416-555-0192</span></p>
+          <p><strong>Travel Insurance:</strong> <span id="prevIceInsurer">Allianz Global Assistance</span></p>
+          <p><strong>Policy &amp; 24/7 Assist:</strong> <span id="prevIcePolicy">POL-884920 / +1 800-555-0144</span></p>
+        </div>
+      </div>
+
+      <h3>Solo Pre-Departure Safety Audit</h3>
+      <ul class="st-audit-list">
+        <li><label><input type="checkbox"> 2 bank cards stored separately (wallet + hidden pouch)</label></li>
+        <li><label><input type="checkbox"> Offline Google Maps &amp; translation pack downloaded</label></li>
+        <li><label><input type="checkbox"> First-night hotel address saved in local script</label></li>
+        <li><label><input type="checkbox"> Itinerary &amp; insurance PDF shared with home contact</label></li>
+      </ul>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,62 @@
+---
+layout: default
+title: "Interactive Solo Packing Checklist Builder — Solo Traveler Tools"
+description: "Build a customized, printable, browser-saved packing list tailored for solo travelers with security and backup essentials."
+---
+
+<section class="st-subpage-hero">
+  <div class="st-container">
+    <nav class="st-breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Tools Directory</a> &rsaquo;
+      <span>Preparation</span>
+    </nav>
+    <h1>Interactive Solo Packing Checklist Builder</h1>
+    <p>Select your trip profile to generate a solo-tested packing list. Check items off as you pack—your progress saves automatically in your browser.</p>
+  </div>
+</section>
+
+<section class="st-directory">
+  <div class="st-container">
+    <div class="st-checklist-controls">
+      <div class="st-field">
+        <label for="pkClimate">Climate</label>
+        <select id="pkClimate">
+          <option value="temperate">Temperate / Layered</option>
+          <option value="warm">Warm / Tropical</option>
+          <option value="cold">Cold / Winter</option>
+        </select>
+      </div>
+      <div class="st-field">
+        <label for="pkStyle">Trip Focus</label>
+        <select id="pkStyle">
+          <option value="city">City &amp; Cultural</option>
+          <option value="active">Walking &amp; Active</option>
+          <option value="cruise">River / Small-Ship Cruise</option>
+        </select>
+      </div>
+      <div class="st-field">
+        <label for="pkCustomItem">Add Custom Item</label>
+        <div class="st-inline-input">
+          <input type="text" id="pkCustomItem" placeholder="e.g., Plug adapter Type G">
+          <button type="button" id="pkAddBtn" class="st-pill-btn st-pill-primary">Add</button>
+        </div>
+      </div>
+      <div class="st-checklist-actions">
+        <button type="button" id="pkPrintBtn" class="st-card-secondary-cta">Print List</button>
+        <button type="button" id="pkResetBtn" class="st-link-action">Reset</button>
+      </div>
+    </div>
+
+    <div class="st-progress-bar-wrap">
+      <div class="st-progress-meta">
+        <span id="pkProgressText">0 of 0 items packed (0%)</span>
+        <span class="st-small">Auto-saved locally</span>
+      </div>
+      <div class="st-meter-track">
+        <div class="st-meter-fill" id="pkProgressFill" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <div class="st-checklist-grid" id="pkChecklistGrid"></div>
+  </div>
+</section>

@@ -1,0 +1,35 @@
+title: "Solo Traveler Tools — Free Solo Travel Calculators & Planners"
+description: "Free interactive calculators, single supplement analyzers, budget estimators, packing checklists, and safety tools built for solo travelers."
+url: "https://tools.solotraveler.org"
+baseurl: ""
+lang: "en"
+
+theme: null
+markdown: kramdown
+permalink: pretty
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+ecosystem:
+  main: "https://www.solotraveler.org"
+  knowledge: "https://knowledge.solotraveler.org"
+  tools: "https://tools.solotraveler.org"
+  trips: "https://trips.solotraveler.org"
+  pages: "https://pages.solotraveler.org"
+  api: "https://api.solotraveler.org"
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+      image: "/assets/images/logo.png"
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/

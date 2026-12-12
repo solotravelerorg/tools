@@ -1,0 +1,114 @@
+---
+layout: default
+title: "Solo Trip Daily & Total Budget Estimator — Solo Traveler Tools"
+description: "Plan a realistic solo travel budget accounting for 100% single-occupancy accommodation, meals, transit, activities, and a safety contingency fund."
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Solo Trip Daily & Total Budget Estimator",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+
+<section class="st-subpage-hero">
+  <div class="st-container">
+    <nav class="st-breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Tools Directory</a> &rsaquo;
+      <span>Cost &amp; Pricing</span>
+    </nav>
+    <h1>Solo Trip Daily &amp; Total Budget Estimator</h1>
+    <p>Unlike couples who split hotel rooms and taxis, solo travelers cover 100% of fixed costs. Model your realistic solo trip total below.</p>
+  </div>
+</section>
+
+<section class="st-directory">
+  <div class="st-container st-tool-workspace">
+    <div class="st-panel">
+      <h2>Trip Parameters</h2>
+
+      <div class="st-preset-row">
+        <span class="st-small">Destination presets:</span>
+        <button type="button" class="st-chip-btn" data-bg-preset="75,35,18,22,650">SE Asia / Budget</button>
+        <button type="button" class="st-chip-btn" data-bg-preset="155,55,28,35,950">Europe / Mid-Range</button>
+        <button type="button" class="st-chip-btn" data-bg-preset="240,80,40,55,1200">Nordics / Comfort</button>
+      </div>
+
+      <div class="st-field-row">
+        <div class="st-field">
+          <label for="bgDays">Nights / Days *</label>
+          <input type="number" id="bgDays" min="1" max="180" value="10">
+        </div>
+        <div class="st-field">
+          <label for="bgFlights">Round-Trip Flights &amp; Insurance ($)</label>
+          <input type="number" id="bgFlights" min="0" step="10" value="950">
+        </div>
+      </div>
+
+      <div class="st-field-row">
+        <div class="st-field">
+          <label for="bgLodging">Private Room / Night ($)</label>
+          <input type="number" id="bgLodging" min="0" step="5" value="155">
+        </div>
+        <div class="st-field">
+          <label for="bgFood">Meals &amp; Coffee / Day ($)</label>
+          <input type="number" id="bgFood" min="0" step="5" value="55">
+        </div>
+      </div>
+
+      <div class="st-field-row">
+        <div class="st-field">
+          <label for="bgTransit">Local Transit &amp; Trains / Day ($)</label>
+          <input type="number" id="bgTransit" min="0" step="5" value="28">
+        </div>
+        <div class="st-field">
+          <label for="bgActivities">Tours, Museums &amp; SIM / Day ($)</label>
+          <input type="number" id="bgActivities" min="0" step="5" value="35">
+        </div>
+      </div>
+
+      <div class="st-field">
+        <label for="bgBuffer">Solo Safety &amp; Contingency Reserve (%)</label>
+        <select id="bgBuffer">
+          <option value="0">0% (No buffer)</option>
+          <option value="10">10% (Standard)</option>
+          <option value="15" selected>15% (Recommended solo buffer for taxis/rebooking)</option>
+          <option value="20">20% (Conservative)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="st-panel st-result-panel" aria-live="polite">
+      <div class="st-kpi-grid">
+        <div class="st-kpi-box">
+          <span class="st-kpi-label">Grand Total (With Buffer)</span>
+          <strong class="st-kpi-val" id="bgOutGrand">$4,129</strong>
+          <span class="st-kpi-sub" id="bgOutDailyTotal">~$413/day all-in</span>
+        </div>
+        <div class="st-kpi-box">
+          <span class="st-kpi-label">On-Ground Daily Spend</span>
+          <strong class="st-kpi-val" id="bgOutOnGround">$273/day</strong>
+          <span class="st-kpi-sub">Excl. flights &amp; buffer</span>
+        </div>
+      </div>
+
+      <h3>Category Breakdown</h3>
+      <dl class="st-breakdown-list" id="bgBreakdownList">
+        <div><dt>Flights &amp; Insurance</dt><dd id="bgRowFlights">$950 (23%)</dd></div>
+        <div><dt>Solo Accommodation (100% single)</dt><dd id="bgRowLodging">$1,550 (38%)</dd></div>
+        <div><dt>Food &amp; Dining</dt><dd id="bgRowFood">$550 (13%)</dd></div>
+        <div><dt>Local Transit &amp; Transfers</dt><dd id="bgRowTransit">$280 (7%)</dd></div>
+        <div><dt>Activities &amp; Connectivity</dt><dd id="bgRowActivities">$350 (8%)</dd></div>
+        <div><dt>Solo Contingency Buffer</dt><dd id="bgRowBuffer">$449 (11%)</dd></div>
+      </dl>
+
+      <div class="st-info-box st-tip-box">
+        <strong>Solo Tip:</strong> Accommodation represents <span id="bgLodgingShare">38%</span> of your total budget. Compare against a <a href="{{ site.ecosystem.trips }}">0% single-supplement small-group trip</a> if lodging exceeds 40%.
+      </div>
+    </div>
+  </div>
+</section>

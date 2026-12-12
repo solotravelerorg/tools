@@ -1,0 +1,46 @@
+<footer class="st-footer">
+  <div class="st-container st-footer-inner">
+    <div class="st-footer-brand">Solo Traveler</div>
+    <p class="st-footer-tagline">Solo Traveler is for those who love and dream of traveling alone.</p>
+
+    <form class="st-subscribe-box" action="{{ site.ecosystem.main }}/#/portal/signup" method="get" target="_blank">
+      <input type="email" name="email" placeholder="jamie@example.com" aria-label="Email address for Solo Traveler newsletter">
+      <button type="submit">Subscribe</button>
+    </form>
+
+    <div class="st-social-row" aria-label="Solo Traveler Social Channels">
+      <a href="https://x.com/solotraveler" target="_blank" rel="noopener noreferrer" aria-label="X">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="{{ site.ecosystem.main }}" target="_blank" rel="noopener noreferrer" aria-label="Solo Traveler Main Site">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </a>
+      <a href="{{ '/api/v1/tools.json' | relative_url }}" aria-label="JSON API Feed">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+      </a>
+    </div>
+
+    <nav class="st-footer-links" aria-label="Footer Navigation">
+      <div class="st-footer-link-row">
+        <a href="{{ site.ecosystem.main }}">Start Here</a>
+        <a href="{{ '/' | relative_url }}">Tools Directory</a>
+        <a href="{{ site.ecosystem.trips }}">Trips</a>
+        <a href="{{ site.ecosystem.knowledge }}">Knowledge</a>
+        <a href="{{ site.ecosystem.pages }}">Pages</a>
+        <a href="{{ site.ecosystem.api }}">API</a>
+      </div>
+      <div class="st-footer-link-row">
+        <a href="{{ '/calculators/single-supplement/' | relative_url }}">Single Supplement Calc</a>
+        <a href="{{ '/calculators/trip-budget/' | relative_url }}">Budget Planner</a>
+        <a href="{{ '/tools/packing-checklist/' | relative_url }}">Packing List</a>
+        <a href="{{ '/tools/safety-readiness/' | relative_url }}">Safety Card</a>
+        <a href="{{ '/tools/currency-tip-card/' | relative_url }}">Currency Card</a>
+        <a href="{{ '/about/' | relative_url }}">Privacy &amp; Methodology</a>
+      </div>
+    </nav>
+
+    <div class="st-footer-copy">
+      &copy; {{ site.time | date: '%Y' }} Solo Traveler (tools.solotraveler.org) &middot; 100% Client-Side Privacy &middot; Hosted on GitHub Pages
+    </div>
+  </div>
+</footer>
